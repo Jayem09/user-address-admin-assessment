@@ -1,0 +1,168 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 1425 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+13 TL
+(Dinglasan JohnMark - Assessment For Full Stack Developer) Tj
+T* (Date: 2026-06-10) Tj
+T* () Tj
+T* (User Address Admin Assessment) Tj
+T* () Tj
+T* (Full-stack assessment project for managing users and their associated addresses.) Tj
+T* () Tj
+T* (Tech Stack) Tj
+T* () Tj
+T* (- Backend: Java 17+, Spring Boot 3, Maven) Tj
+T* (- Frontend: React, Vite, Material UI) Tj
+T* (- Data: In-memory runtime list seeded with example users and addresses) Tj
+T* () Tj
+T* (Project Structure) Tj
+T* () Tj
+T* (text) Tj
+T* (backend/   Spring Boot base service) Tj
+T* (frontend/  React + MUI admin interface) Tj
+T* () Tj
+T* () Tj
+T* (Backend Setup) Tj
+T* () Tj
+T* (From the project root:) Tj
+T* () Tj
+T* (bash) Tj
+T* (cd backend) Tj
+T* (mvn spring-boot:run) Tj
+T* () Tj
+T* () Tj
+T* (The API runs at:) Tj
+T* () Tj
+T* (text) Tj
+T* (http://localhost:8080) Tj
+T* () Tj
+T* () Tj
+T* (Useful endpoints:) Tj
+T* () Tj
+T* (- GET /api/users - list users with nested addresses) Tj
+T* (- GET /api/users/{userId} - get a specific user profile) Tj
+T* (- PUT /api/users/{userId} - update email, first name, and last name) Tj
+T* (- POST /api/users/{userId}/addresses - add an address to a user) Tj
+T* (- PUT /api/users/{userId}/addresses/{addressId} - update one address) Tj
+T* (- DELETE /api/users/{userId}/addresses/{addressId} - remove one address) Tj
+T* () Tj
+T* (Run backend tests:) Tj
+T* () Tj
+T* (bash) Tj
+T* (cd backend) Tj
+ET
+endstream
+endobj
+3 0 obj
+<< /Length 1585 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+13 TL
+(mvn test) Tj
+T* () Tj
+T* () Tj
+T* (Frontend Setup) Tj
+T* () Tj
+T* (Open a second terminal from the project root:) Tj
+T* () Tj
+T* (bash) Tj
+T* (cd frontend) Tj
+T* (npm install) Tj
+T* (npm run dev) Tj
+T* () Tj
+T* () Tj
+T* (The web app runs at:) Tj
+T* () Tj
+T* (text) Tj
+T* (http://localhost:5173) Tj
+T* () Tj
+T* () Tj
+T* (If the API is hosted somewhere else, set:) Tj
+T* () Tj
+T* (bash) Tj
+T* (VITE_API_BASE_URL=http://localhost:8080/api npm run dev) Tj
+T* () Tj
+T* () Tj
+T* (Run frontend checks:) Tj
+T* () Tj
+T* (bash) Tj
+T* (cd frontend) Tj
+T* (npm run lint) Tj
+T* (npm run build) Tj
+T* () Tj
+T* () Tj
+T* (Design Choices) Tj
+T* () Tj
+T* (- I modeled the backend around the real workflow: a user profile owns a one-to-many) Tj
+T* (list of addresses.) Tj
+T* (- The list endpoint returns users with address counts so the admin can quickly) Tj
+T* (understand profile completeness.) Tj
+T* (- The detail page keeps profile fields and address records together because) Tj
+T* (administrators usually need context while editing addresses.) Tj
+T* (- Address edits are saved per address instead of through one large page-level save.) Tj
+T* (That reduces accidental changes and makes the API contract easier to test.) Tj
+T* (- State management is local React state because the data surface is small. After each) Tj
+T* (mutation, the UI replaces its local user state with the API response.) Tj
+T* (- The UI uses MUI cards, grids, alerts, and form controls to keep the layout) Tj
+T* (professional without adding unnecessary navigation or visual clutter.) Tj
+T* () Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Length 297 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+13 TL
+(Notes) Tj
+T* () Tj
+T* (- No database is required for this assessment, so data resets when the backend restarts.) Tj
+T* (- CORS is enabled for local Vite dev servers on localhost and 127.0.0.1.) Tj
+T* (- Example users and addresses are seeded in UserRepository.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> /ProcSet [/PDF /Text] >> /Contents 2 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> /ProcSet [/PDF /Text] >> /Contents 3 0 R >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> /ProcSet [/PDF /Text] >> /Contents 4 0 R >>
+endobj
+8 0 obj
+<< /Type /Pages /Kids [5 0 R 6 0 R 7 0 R] /Count 3 >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000001562 00000 n 
+0000003199 00000 n 
+0000003547 00000 n 
+0000003695 00000 n 
+0000003843 00000 n 
+0000003991 00000 n 
+0000004060 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+4109
+%%EOF
